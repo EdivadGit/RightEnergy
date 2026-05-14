@@ -28,5 +28,9 @@
 	<string>MainMenu</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
+	<key>NSLocationUsageDescription</key>
+	<string>Utilizziamo la tua posizione per fornire previsioni meteo accurate per la tua zona.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Utilizziamo la tua posizione per fornire previsioni meteo accurate per la tua zona.</string>
 </dict>
 </plist>
